@@ -263,7 +263,7 @@ pkgs.mkShell {
     export PGRSTBENCH_WITH_UNIX_SOCKET="true"
     export PGRSTBENCH_SEPARATE_PG="true"
 
-    export PGRSTBENCH_PGRST_VER="v16.4"
+    export PGRSTBENCH_PGRST_VER="v16.8"
     export PGRSTBENCH_PGRST_EXTRA_CONFIG=""
     export PGRSTBENCH_EC2_PGRST_INSTANCE_TYPE="m5a.8xlarge"
     ${defaultGhcRts}
