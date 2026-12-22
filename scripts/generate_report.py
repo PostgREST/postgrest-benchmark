@@ -105,7 +105,7 @@ def write_vs_markdown(data, path, version_as_variant=False):
     if len(variants) < 2:
         return False
 
-    summary_metrics = ["http_reqs (req/s)", "p50", "p95"]
+    summary_metrics = ["http_reqs (req/s)", *LATENCY_METRICS]
     averages = data.groupby(
         ["K6 script"] + series_columns + variant_columns, dropna=False
     )[METRICS].mean()
