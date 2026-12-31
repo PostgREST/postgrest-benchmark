@@ -8,7 +8,7 @@ let
   nixosAMI = builtins.toString (builtins.readFile ./${global.nixosAMIFile});
   accessKeyId = builtins.getEnv "PGRSTBENCH_AWS_PROFILE";
   maxFileDescriptors = 500000;
-  pgPackage = pkgs.postgresql_14;
+  pgPackage = pkgs.postgresql_15;
   tuning = import ./tuning.nix;
   env = {
     withNginx = builtins.getEnv "PGRSTBENCH_WITH_NGINX" == "true";
