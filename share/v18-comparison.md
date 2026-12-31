@@ -1,0 +1,26 @@
+| Version   | K6 script                | EC2         | Separate PG   | GHC RTS   | Extra config   |   VUs |   http_reqs (req/s) |   failed requests | p50      | p90       | p95       | Duration       |
+|:----------|:-------------------------|:------------|:--------------|:----------|:---------------|------:|--------------------:|------------------:|:---------|:----------|:----------|:---------------|
+| v16.8     | k6/GETAllEmbed.js        | m5a.8xlarge | true          | -A64m     |                |   400 |             328.704 |                 0 | 981.36ms | 2188.05ms | 2726.52ms | 61006.162334ms |
+| v16.8     | k6/GETSingleEmbed.js     | m5a.8xlarge | true          | -A64m     |                |   400 |            6205.02  |                 0 | 61.85ms  | 83.53ms   | 106.90ms  | 60042.349457ms |
+| v16.8     | k6/GETSingle.js          | m5a.8xlarge | true          | -A64m     |                |   400 |            6165.17  |                 0 | 62.33ms  | 82.47ms   | 99.73ms   | 60054.647417ms |
+| v16.8     | k6/GETSingleJWT.js       | m5a.8xlarge | true          | -A64m     |                |   400 |            6083.97  |                 0 | 62.92ms  | 82.45ms   | 102.17ms  | 60053.103835ms |
+| v16.8     | k6/GETSingleUniqueJWT.js | m5a.8xlarge | true          | -A64m     |                |   400 |            5833.79  |                 0 | 61.96ms  | 79.24ms   | 154.77ms  | 60054.149639ms |
+| v16.8     | k6/OPTIONSUniqueJWT.js   | m5a.8xlarge | true          | -A64m     |                |   400 |           53310.3   |                 0 | 2.27ms   | 8.37ms    | 12.49ms   | 60003.272573ms |
+| v16.8     | k6/PATCHSingle.js        | m5a.8xlarge | true          | -A64m     |                |   400 |            6020.51  |                 0 | 63.48ms  | 80.94ms   | 103.32ms  | 60050.417219ms |
+| v16.8     | k6/POSTBulk.js           | m5a.8xlarge | true          | -A64m     |                |   400 |            4796.62  |                 0 | 70.05ms  | 127.45ms  | 156.01ms  | 60523.209791ms |
+| v16.8     | k6/POSTSingle.js         | m5a.8xlarge | true          | -A64m     |                |   400 |            5914.74  |                 0 | 64.62ms  | 83.54ms   | 110.22ms  | 60124.872012ms |
+| v16.8     | k6/RPCGETSingleEmbed.js  | m5a.8xlarge | true          | -A64m     |                |   400 |            5677.76  |                 0 | 68.44ms  | 90.77ms   | 112.77ms  | 60056.938901ms |
+| v16.8     | k6/RPCGETSingle.js       | m5a.8xlarge | true          | -A64m     |                |   400 |            5854.28  |                 0 | 66.98ms  | 87.08ms   | 101.99ms  | 60064.425186ms |
+| v16.8     | k6/RPCSimple.js          | m5a.8xlarge | true          | -A64m     |                |   400 |            5776.19  |                 0 | 67.60ms  | 86.05ms   | 104.63ms  | 60037.009477ms |
+| v18       | k6/GETAllEmbed.js        | m5a.8xlarge | true          | -A64m     |                |   400 |             330.409 |                 0 | 979.85ms | 2173.82ms | 2719.53ms | 61006.290198ms |
+| v18       | k6/GETSingleEmbed.js     | m5a.8xlarge | true          | -A64m     |                |   400 |           18008.6   |                 0 | 9.22ms   | 33.38ms   | 49.28ms   | 60028.226952ms |
+| v18       | k6/GETSingle.js          | m5a.8xlarge | true          | -A64m     |                |   400 |           21590.7   |                 0 | 6.62ms   | 22.51ms   | 39.23ms   | 60032.755941ms |
+| v18       | k6/GETSingleJWT.js       | m5a.8xlarge | true          | -A64m     |                |   400 |           20579.3   |                 0 | 6.67ms   | 26.11ms   | 48.09ms   | 60058.530371ms |
+| v18       | k6/GETSingleUniqueJWT.js | m5a.8xlarge | true          | -A64m     |                |   400 |           15614.1   |                 0 | 7.91ms   | 35.54ms   | 107.99ms  | 60107.947458ms |
+| v18       | k6/OPTIONSUniqueJWT.js   | m5a.8xlarge | true          | -A64m     |                |   400 |           52223.6   |                 0 | 2.26ms   | 8.45ms    | 12.67ms   | 60002.135554ms |
+| v18       | k6/PATCHSingle.js        | m5a.8xlarge | true          | -A64m     |                |   400 |           13546.1   |                 0 | 6.30ms   | 49.02ms   | 221.68ms  | 60022.278311ms |
+| v18       | k6/POSTBulk.js           | m5a.8xlarge | true          | -A64m     |                |   400 |            6058.39  |                 1 | 25.38ms  | 218.96ms  | 299.77ms  | 60620.686471ms |
+| v18       | k6/POSTSingle.js         | m5a.8xlarge | true          | -A64m     |                |   400 |           14840.4   |                 0 | 6.80ms   | 49.21ms   | 108.98ms  | 60183.099853ms |
+| v18       | k6/RPCGETSingleEmbed.js  | m5a.8xlarge | true          | -A64m     |                |   400 |           16652.5   |                 0 | 9.42ms   | 29.36ms   | 54.12ms   | 60024.179494ms |
+| v18       | k6/RPCGETSingle.js       | m5a.8xlarge | true          | -A64m     |                |   400 |           20503.1   |                 0 | 6.61ms   | 25.20ms   | 43.28ms   | 60035.618006ms |
+| v18       | k6/RPCSimple.js          | m5a.8xlarge | true          | -A64m     |                |   400 |           19808.7   |                 0 | 7.25ms   | 24.99ms   | 44.74ms   | 60037.541122ms |
