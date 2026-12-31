@@ -42,6 +42,7 @@ let
     "v16.3" = "sha256-TrQU65SMiACGPMjJiWoXthGy3M+f9YH01X9C7JzO5A0=";
     "v16.4" = "sha256-tH7Mgvzh3Ou7xBg9g55S8H92MMnXrQ9U23U9GTkpk1Q=";
     "v16.8" = "sha256-txo9FJOMlTnQQIDRTs+yG/LuAQ/rjyAmGr046ryvL6w=";
+    "v18.0" = "sha256-KHKcAkdwZnfmXO7upz85YB7dzYYAZyFZPIiNwDHpN3Y=";
   };
   selectedVersion = if postgrestVer == "" then "v14.17" else postgrestVer;
 in
